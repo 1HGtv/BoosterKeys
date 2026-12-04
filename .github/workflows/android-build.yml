@@ -55,7 +55,8 @@ jobs:
         run: |
           gradle assembleRelease
           BUILD_TOOLS=$(ls -d /usr/local/lib/android/sdk/build-tools/* | tail -n 1)
-          $BUILD_TOOLS/zipalign -v -p 4 build/outputs/apk/release/android-app-release-unsigned.apk build/outputs/apk/release/BoosterKeys-Beta-aligned.apk
+          UNSIGNED_APK=$(ls build/outputs/apk/release/*-release-unsigned.apk | head -n 1)
+          $BUILD_TOOLS/zipalign -v -p 4 "$UNSIGNED_APK" build/outputs/apk/release/BoosterKeys-Beta-aligned.apk
           $BUILD_TOOLS/apksigner sign --ks ~/.boosterkeys-keystore/1hg-release.jks \
             --ks-key-alias onehgtv --ks-pass pass:boosterkeys1hg --key-pass pass:boosterkeys1hg \
             --out build/outputs/apk/release/BoosterKeys-Beta-Signed.apk \
