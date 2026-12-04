@@ -1,0 +1,18 @@
+{
+  "pack_id": "anime_manga",
+  "version": 1,
+  "words": [
+    "Anime", "Manga", "Manhwa", "Manhua", "Webtoon", "Light Novel", "LN",
+    "Isekai", "Shonen", "Shojo", "Seinen", "Josei", "Mecha", "Slice of Life",
+    "Shounen", "Shoujo", "Senpai", "Kouhai", "Sensei", "Sama", "Kun", "Chan",
+    "San", "Onii-chan", "Onee-san", "Waifu", "Husbando", "Tsundere", "Yandere",
+    "Kuudere", "Dandere", "Chibi", "Kawaii", "Sugoi", "Baka", "Nani", "Omae",
+    "Nakama", "Jutsu", "Chakra", "Ki", "Nen", "Haki", "Bankai", "Shikai",
+    "Zanpakuto", "Quirk", "Titan", "Ghoul", "Demon Slayer", "Hashira", "Nichirin",
+    "Stand", "Hamon", "Domain Expansion", "Cursed Energy", "Shinigami", "Hollow",
+    "Kaiju", "Mecha", "Gundam", "Eva", "Cosplay", "Cosplayer", "Otaku", "Weeb",
+    "Sub", "Subbed", "Dub", "Dubbed", "Simulcast", "Filler", "Canon", "Fanon",
+    "Arc", "Omake", "OVA", "ONA", "OP", "ED", "Sakuga", "Chibi", "Nendoroid",
+    "Figma", "Scale Figure", "Gacha", "Crunchyroll", "Funimation", "Viz"
+  ]
+}
