@@ -1,0 +1,96 @@
+{
+  "manifest_version": 1,
+  "last_updated": "2026-12-03",
+  "packs": [
+    {
+      "id": "pokemon_universe",
+      "name": "Pokémon Universe",
+      "category": "Games",
+      "description": "All 1,028 Pokémon species, Legends Z-A Megas, and tricky TCG terms.",
+      "version": 1,
+      "file": "pokemon.json",
+      "default_enabled": true,
+      "is_custom_slot": false
+    },
+    {
+      "id": "arc_raiders",
+      "name": "ARC Raiders",
+      "category": "Games",
+      "description": "Enemies, crafting parts, weapons, and extraction terms.",
+      "version": 1,
+      "file": "arc_raiders.json",
+      "default_enabled": false,
+      "is_custom_slot": false
+    },
+    {
+      "id": "custom_games",
+      "name": "Custom Game Loadout",
+      "category": "Games",
+      "description": "Add your own game titles, character names, or guild tags.",
+      "version": 1,
+      "file": "local_custom_games",
+      "default_enabled": true,
+      "is_custom_slot": true
+    },
+    {
+      "id": "gaming_slang",
+      "name": "General Gaming & Stream",
+      "category": "Gaming & Stream",
+      "description": "Universal lobby, RPG, Twitch chat, and shooter terms.",
+      "version": 1,
+      "file": "gaming_slang.json",
+      "default_enabled": false,
+      "is_custom_slot": false
+    },
+    {
+      "id": "custom_gaming_stream",
+      "name": "Custom Stream Loadout",
+      "category": "Gaming & Stream",
+      "description": "Add your own emotes, commands, or community inside jokes.",
+      "version": 1,
+      "file": "local_custom_gaming_stream",
+      "default_enabled": true,
+      "is_custom_slot": true
+    },
+    {
+      "id": "tcg_collectibles",
+      "name": "TCG & Grading Lingo",
+      "category": "Collectibles",
+      "description": "Rarities, card conditions, sleeves, and grading companies.",
+      "version": 1,
+      "file": "tcg_collectibles.json",
+      "default_enabled": false,
+      "is_custom_slot": false
+    },
+    {
+      "id": "custom_collectibles",
+      "name": "Custom Collector Loadout",
+      "category": "Collectibles",
+      "description": "Add specific set codes, seller handles, or chase card names.",
+      "version": 1,
+      "file": "local_custom_collectibles",
+      "default_enabled": true,
+      "is_custom_slot": true
+    },
+    {
+      "id": "uncensored",
+      "name": "Uncensored / Swear Words",
+      "category": "Everyday",
+      "description": "Stop autocorrect from changing profanity to ducking.",
+      "version": 1,
+      "file": "uncensored.json",
+      "default_enabled": false,
+      "is_custom_slot": false
+    },
+    {
+      "id": "custom_everyday",
+      "name": "Custom Everyday Loadout",
+      "category": "Everyday",
+      "description": "Add friends' names, local spots, or personal shorthand.",
+      "version": 1,
+      "file": "local_custom_everyday",
+      "default_enabled": true,
+      "is_custom_slot": true
+    }
+  ]
+}
