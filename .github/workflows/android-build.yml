@@ -25,6 +25,12 @@ jobs:
         with:
           gradle-version: '8.5'
 
+      - name: Prepare Source Folder
+        working-directory: ./android-app
+        run: |
+          mkdir -p src/main/java
+          cp *.kt src/main/java/
+
       - name: Build Debug APK
         working-directory: ./android-app
         run: gradle assembleDebug
