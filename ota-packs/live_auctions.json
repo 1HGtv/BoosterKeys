@@ -1,0 +1,18 @@
+{
+  "pack_id": "live_auctions",
+  "version": 1,
+  "words": [
+    "Whatnot", "Mercari", "eBay", "TCGplayer", "Poshmark", "Depop", "Etsy",
+    "Givvy", "Givvys", "Giveaway", "Buyer Givvy", "Follower Givvy", "Bookmark",
+    "Bookmarked", "Raid", "Raiding", "Mod", "Mods", "Pin", "Pinned", "BIN",
+    "Buy It Now", "OBO", "Or Best Offer", "Auction", "Sudden Death", "Custom Bid",
+    "Max Bid", "Snipe", "Sniped", "Shill", "Run", "Running", "Flash Sale",
+    "Pull Box", "Mystery Box", "Slab Pack", "Repack", "Bounty", "Hit", "Chaser",
+    "Floor", "Ceiling", "Wheel", "Spin", "Spot", "Spots", "Claim", "Claimed",
+    "Pass", "Sold", "Bundle", "Bundled", "Combined Shipping", "Free Shipping",
+    "First Class", "Ground Advantage", "Priority", "Tracking", "Label", "Thermal",
+    "Bubble Mailer", "Poly Mailer", "Boxed", "Bubble Wrap", "Fragile", "Minty",
+    "Clean", "Fresh", "Pack Fresh", "Sleeved", "Toploaded", "Comp", "Comps",
+    "Last Sold", "Market Price", "Low", "Mid", "High", "Lot", "Bulk", "Singles"
+  ]
+}
