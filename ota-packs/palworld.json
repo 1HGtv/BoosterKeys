@@ -1,6 +1,6 @@
 {
   "pack_id": "palworld",
-  "version": 1,
+  "version": 2,
   "words": [
     "Palworld", "Palpagos", "Paldeck", "Pal Sphere", "Mega Sphere", "Giga Sphere",
     "Hyper Sphere", "Ultra Sphere", "Legendary Sphere", "Exotic Sphere", "Paldium",
@@ -37,6 +37,12 @@
     "Xenovader", "Xenogard", "Xenolord", "Splatterina", "Tarantriss", "Azurmane",
     "Bastigor", "Prunelia", "Nyafia", "Gildane", "Celesdir", "Omascul",
     "Smokie", "Nitemary", "Starryon", "Silvegis", "Eidolon", "Eidolon Ignis",
-    "Elgrove", "Hartalis", "Neptilius", "Alpha Pal", "Lucky Pal", "Sakurajima", "Feybreak"
+    "Elgrove", "Hartalis", "Neptilius", "Alpha Pal", "Lucky Pal", "Sakurajima", "Feybreak",
+        "Palbox", "Pal Essence Condenser", "Egg Incubator", "Breeding Farm",
+    "Cake", "Palsphere", "Lifmunk Effigy", "Technology Points", "Ancient Civilization",
+    "Syndicate", "Free Pal Alliance", "Brothers of the Eternal Pyre", "PIDF",
+    "Rayne Syndicate", "Alpha", "Lucky", "Workaholic", "Artisan", "Swift",
+    "Runner", "Nimble", "Ferocious", "Musclehead", "Legend", "Vampiric", "Diamond Body"
+
   ]
 }
