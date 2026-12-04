@@ -1,6 +1,6 @@
 {
-  "manifest_version": 2,
-  "last_updated": "2026-12-03",
+  "manifest_version": 3,
+  "last_updated": "2026-12-04",
   "packs": [
     {
       "id": "pokemon_universe",
@@ -32,6 +32,17 @@
       "default_enabled": false,
       "is_custom_slot": false
     },
+    {
+      "id": "palworld",
+      "name": "Palworld",
+      "category": "Games",
+      "description": "Paldeck species, elemental variants, spheres, and Feybreak Pals.",
+      "version": 1,
+      "file": "palworld.json",
+      "default_enabled": false,
+      "is_custom_slot": false
+    },
+
     {
       "id": "custom_games",
       "name": "Custom Game Loadout",
