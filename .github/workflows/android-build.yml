@@ -7,7 +7,7 @@ on:
 
 jobs:
   build-apk:
-    name: Compile BoosterKeys APK
+    name: Compile Signed BoosterKeys Beta APK
     runs-on: ubuntu-latest
 
     steps:
@@ -25,6 +25,22 @@ jobs:
         with:
           gradle-version: '8.5'
 
+      - name: Cache Permanent 1HG Signing Key
+        uses: actions/cache@v4
+        with:
+          path: ~/.boosterkeys-keystore
+          key: onehgtv-boosterkeys-release-key-v1
+
+      - name: Ensure 1HG Release Keystore Exists
+        run: |
+          mkdir -p ~/.boosterkeys-keystore
+          if [ ! -f ~/.boosterkeys-keystore/1hg-release.jks ]; then
+            keytool -genkey -v -keystore ~/.boosterkeys-keystore/1hg-release.jks \
+              -alias onehgtv -keyalg RSA -keysize 2048 -validity 10000 \
+              -storepass boosterkeys1hg -keypass boosterkeys1hg \
+              -dname "CN=1HGtv, OU=BoosterKeys, O=1HG World, L=Campbellsport, ST=WI, C=US"
+          fi
+
       - name: Prepare Source & Drawables
         run: |
           mkdir -p android-app/src/main/java
@@ -34,12 +50,19 @@ jobs:
             [ -f "$f" ] && cp "$f" "android-app/src/main/res/drawable/$(echo "$f" | tr '[:upper:]' '[:lower:]')"
           done
 
-      - name: Build Debug APK
+      - name: Build & Sign Beta APK
         working-directory: ./android-app
-        run: gradle assembleDebug
+        run: |
+          gradle assembleRelease
+          BUILD_TOOLS=$(ls -d /usr/local/lib/android/sdk/build-tools/* | tail -n 1)
+          $BUILD_TOOLS/zipalign -v -p 4 build/outputs/apk/release/android-app-release-unsigned.apk build/outputs/apk/release/BoosterKeys-Beta-aligned.apk
+          $BUILD_TOOLS/apksigner sign --ks ~/.boosterkeys-keystore/1hg-release.jks \
+            --ks-key-alias onehgtv --ks-pass pass:boosterkeys1hg --key-pass pass:boosterkeys1hg \
+            --out build/outputs/apk/release/BoosterKeys-Beta-Signed.apk \
+            build/outputs/apk/release/BoosterKeys-Beta-aligned.apk
 
-      - name: Upload APK Artifact
+      - name: Upload Signed Beta APK
         uses: actions/upload-artifact@v4
         with:
-          name: BoosterKeys-Android-Debug
-          path: android-app/build/outputs/apk/debug/*.apk
+          name: BoosterKeys-Beta-Signed
+          path: android-app/build/outputs/apk/release/BoosterKeys-Beta-Signed.apk
