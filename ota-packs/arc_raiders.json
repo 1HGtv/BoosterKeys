@@ -12,6 +12,11 @@
     "Torrente", "Venator", "Vulcano", "Canto",
     "ARC Alloy", "Motion Core", "Powercell", "Pop Trigger", "Queen Reactor",
     "Raider Tool", "Adrenaline Shot", "Agave Juice", "Blueprint", "Loadout",
-    "Augment", "Shield", "Trinket", "Thruster", "Canister", "Hitbox", "Aggro"
+    "Augment", "Shield", "Trinket", "Thruster", "Canister", "Hitbox", "Aggro",
+    "Bully", "Bully Fragmenter", "Dolabra", "Bantam", "Rascal", "Stiletto",
+    "Tether Launcher", "Showstopper", "Jolt Mine", "Snap Blast Grenade",
+    "Pendola Pass", "Frozen Trail", "Electromagnetic Storm", "Amplification Module",
+    "Raider Tokens", "Wolfpack", "Deadline", "Gunsmith", "Outpost"
+
   ]
 }
