@@ -1,0 +1,17 @@
+{
+  "pack_id": "arc_raiders",
+  "version": 1,
+  "words": [
+    "ARC", "Raider", "Raiders", "Speranza", "Topside", "Extraction", "Extract",
+    "Wasp", "Hornet", "Snitch", "Tick", "Pop", "Fireball", "Turret", "Sentinel",
+    "Surveyor", "Shredder", "Spotter", "Rocketeer", "Bastion", "Bombardier",
+    "Leaper", "Queen", "Matriarch", "Probe", "Courier", "Harvester",
+    "Aphelion", "Anvil", "Arpeggio", "Bettina", "Bobcat", "Burletta",
+    "Equalizer", "Ferro", "Hairpin", "Hullcracker", "Il Toro", "Jupiter",
+    "Kettle", "Osprey", "Rattler", "Renegade", "Stitcher", "Tempest",
+    "Torrente", "Venator", "Vulcano", "Canto",
+    "ARC Alloy", "Motion Core", "Powercell", "Pop Trigger", "Queen Reactor",
+    "Raider Tool", "Adrenaline Shot", "Agave Juice", "Blueprint", "Loadout",
+    "Augment", "Shield", "Trinket", "Thruster", "Canister", "Hitbox", "Aggro"
+  ]
+}
