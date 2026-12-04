@@ -25,11 +25,14 @@ jobs:
         with:
           gradle-version: '8.5'
 
-      - name: Prepare Source Folder
-        working-directory: ./android-app
+      - name: Prepare Source & Drawables
         run: |
-          mkdir -p src/main/java
-          cp *.kt src/main/java/
+          mkdir -p android-app/src/main/java
+          mkdir -p android-app/src/main/res/drawable
+          cp android-app/*.kt android-app/src/main/java/
+          for f in *.png; do
+            [ -f "$f" ] && cp "$f" "android-app/src/main/res/drawable/$(echo "$f" | tr '[:upper:]' '[:lower:]')"
+          done
 
       - name: Build Debug APK
         working-directory: ./android-app
@@ -40,4 +43,3 @@ jobs:
         with:
           name: BoosterKeys-Android-Debug
           path: android-app/build/outputs/apk/debug/*.apk
-
