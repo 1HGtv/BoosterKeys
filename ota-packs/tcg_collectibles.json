@@ -1,6 +1,6 @@
 {
   "pack_id": "tcg_collectibles",
-  "version": 1,
+  "version": 2,
   "words": [
     "TCG", "Holo", "Reverse Holo", "Non-Holo", "Full Art", "Alt Art", "SIR",
     "SAR", "AR", "IR", "UR", "HR", "SR", "RR", "RRR", "CSR", "CHR",
@@ -22,7 +22,14 @@
     "Penny Sleeves", "Top Loaders", "Magnetic Case", "UV Protected", "Ding Defenders",
     "Card Savers", "Binder", "Side-Loading", "Zip Binder", "Playmat", "Deck Box",
     "Dice", "Damage Counters", "VSTAR Marker", "GX Marker", "Pop Report", "Low Pop",
-    "Pop 1", "Upcharge", "Subgrades", "Centering", "Corners", "Edges", "Surface"
+    "Pop 1", "Upcharge", "Subgrades", "Centering", "Corners", "Edges", "Surface",
+    "Japanese", "JP", "Korean", "KR", "Simplified Chinese", "S-Chinese",
+    "Booster Box", "BB", "Half Booster", "High Class Pack", "Terastal",
+    "Shiny Treasure", "151", "VSTAR Universe", "Eevee Heroes", "Tag Team",
+    "Alt", "SIRs", "SARs", "IRs", "ARs", "Pokéball", "Masterball", "Texture",
+    "Holofoil", "Reverse", "Nonholo", "Mint", "Gem", "Grade", "Grading",
+    "Submission", "Sub", "Pop", "Cert", "Scan", "UV", "Acrylic", "Display Case"
+
 
   ]
 }
