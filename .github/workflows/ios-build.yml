@@ -1,0 +1,23 @@
+name: iOS Cloud Check
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Verify Swift Code on macOS
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Select Latest Xcode
+        run: sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
+
+      - name: Check Swift Syntax
+        run: |
+          echo "Checking Swift files in ios-app..."
+          find ios-app -name "*.swift" -print0 | xargs -0 -n 1 swiftc -parse
