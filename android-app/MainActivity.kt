@@ -11,6 +11,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
@@ -60,13 +61,13 @@ fun BoosterKeysApp() {
             TopAppBar(
                 title = {
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text("BoosterKeys", fontWeight = FontWeight.Bold, color = StarlightWhite)
-                        Spacer(modifier = Modifier.width(8.dp))
                         Image(
-                            painter = painterResource(id = R.drawable.wordmark_1hg),
-                            contentDescription = "1HG",
-                            modifier = Modifier.height(18.dp)
+                            painter = painterResource(id = R.drawable.nebula_logo),
+                            contentDescription = "1HG Nebula",
+                            modifier = Modifier.size(28.dp)
                         )
+                        Spacer(modifier = Modifier.width(10.dp))
+                        Text("BoosterKeys", fontWeight = FontWeight.Bold, color = StarlightWhite)
                     }
                 },
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = SpaceBlack)
@@ -147,10 +148,20 @@ fun BoosterKeysApp() {
 @Composable
 fun SegmentedBottomBar(selectedTab: Int, onSelectTab: (Int) -> Unit) {
     val tabs = listOf("Packs", "WordDeck", "Gear")
-    Column(modifier = Modifier.fillMaxWidth().background(NebulaSurface)) {
-        HorizontalDivider(color = NebulaElevated, thickness = 1.dp)
+    Column(modifier = Modifier.fillMaxWidth().background(NebulaElevated)) {
+        // Illuminated cosmic cyan-to-purple top border separating the tray from pack cards
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(2.dp)
+                .background(
+                    Brush.horizontalGradient(
+                        colors = listOf(CosmicPurple, ElectricCyan, CosmicPurple)
+                    )
+                )
+        )
         Row(
-            modifier = Modifier.fillMaxWidth().height(52.dp),
+            modifier = Modifier.fillMaxWidth().height(54.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
             tabs.forEachIndexed { index, title ->
@@ -159,6 +170,7 @@ fun SegmentedBottomBar(selectedTab: Int, onSelectTab: (Int) -> Unit) {
                     modifier = Modifier
                         .weight(1f)
                         .fillMaxHeight()
+                        .background(if (isSelected) ElectricCyan.copy(alpha = 0.08f) else NebulaElevated)
                         .clickable { onSelectTab(index) },
                     contentAlignment = Alignment.Center
                 ) {
@@ -168,22 +180,13 @@ fun SegmentedBottomBar(selectedTab: Int, onSelectTab: (Int) -> Unit) {
                         fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Medium,
                         fontSize = 15.sp
                     )
-                    if (isSelected) {
-                        Box(
-                            modifier = Modifier
-                                .align(Alignment.BottomCenter)
-                                .fillMaxWidth(0.5f)
-                                .height(2.dp)
-                                .background(ElectricCyan)
-                        )
-                    }
                 }
                 if (index < tabs.lastIndex) {
                     Box(
                         modifier = Modifier
                             .width(1.dp)
-                            .height(22.dp)
-                            .background(MutedGrey.copy(alpha = 0.35f))
+                            .height(24.dp)
+                            .background(ElectricCyan.copy(alpha = 0.3f))
                     )
                 }
             }
