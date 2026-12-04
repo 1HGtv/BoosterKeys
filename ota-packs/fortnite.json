@@ -1,6 +1,6 @@
 {
   "pack_id": "fortnite",
-  "version": 1,
+  "version": 2,
   "words": [
     "Fortnite", "V-Bucks", "Battle Bus", "Loot Llama", "Llama", "Chug Jug",
     "Chug Splash", "Slurp", "Slurp Juice", "Shield Potion", "Mini Shield",
@@ -17,6 +17,12 @@
     "Salty Springs", "Slurpy Swamp", "Lazy Lake", "Sweaty Sands", "Mythic",
     "Exotic", "Vault", "Keycard", "Medallion", "Augment", "Bounty", "Gold Bars",
     "Mats", "Brick", "Metal", "Wood", "AR", "Pump", "Tac", "SMG", "Sniper",
-    "Scar", "Heavy Sniper", "Grappler", "Harpoon"
+    "Scar", "Heavy Sniper", "Grappler", "Harpoon",
+    "OG", "Reload", "Ballistic", "Lego Fortnite", "Rocket Racing", "Festival",
+    "Chapter", "Season", "Battle Pass", "Item Shop", "Creator Code", "SAC",
+    "Kinetic Blade", "Shockwave Hammer", "ODM Gear", "Web-Shooters", "Nitro",
+    "Med Mist", "Slap Juice", "Shield Breaker", "EMP", "Bunker", "Bush",
+    "Full Box", "200 Pump", "One-Shot", "Cracked", "White", "Rebooting", "Third Party"
+
   ]
 }
