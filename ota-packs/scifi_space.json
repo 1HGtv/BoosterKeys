@@ -1,0 +1,18 @@
+{
+  "pack_id": "scifi_space",
+  "version": 1,
+  "words": [
+    "Universe", "Galaxy", "Nebula", "Cosmos", "Cosmic", "Supernova", "Hypernova",
+    "Black Hole", "Event Horizon", "Singularity", "Wormhole", "Quasar", "Pulsar",
+    "Magnetar", "Exoplanet", "Asteroid", "Meteor", "Meteorite", "Comet", "Orbit",
+    "Orbital", "Zero-G", "Microgravity", "Lightyear", "Parsec", "Astronomical",
+    "Constellation", "Andromeda", "Orion", "Milky Way", "Solar Flare", "Eclipse",
+    "Equinox", "Solstice", "Apogee", "Perigee", "Starship", "Spacecraft", "Shuttle",
+    "Cruiser", "Dreadnought", "Frigate", "Corvette", "Interceptor", "Fighter",
+    "Warp", "Warp Drive", "Hyperdrive", "FTL", "Sublight", "Thruster", "Ion Drive",
+    "Cryosleep", "Stasis", "Terraforming", "Cybernetic", "Cyborg", "Android",
+    "Synthetic", "AI", "Hologram", "Holo", "Forcefield", "Deflector", "Laser",
+    "Plasma", "Photon", "Quantum", "Antimatter", "Dark Matter", "Dark Energy",
+    "Alien", "Extraterrestrial", "Xeno", "Xenomorph", "Starbase", "Outpost"
+  ]
+}
