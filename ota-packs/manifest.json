@@ -1,5 +1,5 @@
 {
-  "manifest_version": 3,
+  "manifest_version": 4,
   "last_updated": "2026-12-04",
   "packs": [
     {
@@ -72,6 +72,16 @@
       "file": "local_custom_gaming_stream",
       "default_enabled": true,
       "is_custom_slot": true
+    },
+    {
+      "id": "mtg",
+      "name": "Magic: The Gathering",
+      "category": "Collectibles",
+      "description": "Formats, guild names, keywords, Planeswalkers, and Commander terms.",
+      "version": 1,
+      "file": "mtg.json",
+      "default_enabled": false,
+      "is_custom_slot": false
     },
     {
       "id": "tcg_collectibles",
