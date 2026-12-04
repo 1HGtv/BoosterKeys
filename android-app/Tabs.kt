@@ -303,7 +303,7 @@ fun GearTab(syncStatus: String, onForceSync: () -> Unit) {
                     modifier = Modifier.size(96.dp)
                 )
                 Spacer(modifier = Modifier.height(4.dp))
-                Text("Tap the Nebula to enter 1HG World", fontSize = 11.sp, color = ElectricCyan)
+                Text("", fontSize = 11.sp, color = ElectricCyan)
             }
         }
 
