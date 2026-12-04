@@ -12,7 +12,7 @@ import java.util.Locale
 // CONFIGURATION TOKENS (Grok Audit Markers)
 object AndroidAppConfig {
     // Replace with your GitHub Raw folder URL (same as iOS!)
-    const val OTA_BASE_URL = "REPLACE_WITH_YOUR_GITHUB_RAW_URL"
+    const val OTA_BASE_URL = "https://raw.githubusercontent.com/1HGtv/BoosterKeys/refs/heads/main/ota-packs/"
 }
 
 data class AndroidWordPack(
