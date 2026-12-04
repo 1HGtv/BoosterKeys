@@ -1,5 +1,6 @@
 package com.onehgtv.boosterkeys
 
+import android.content.Context
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -34,10 +35,12 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun BoosterKeysApp() {
     val context = LocalContext.current
+    val prefs = remember { context.getSharedPreferences("boosterkeys_prefs", Context.MODE_PRIVATE) }
     val injector = remember { PackInjector(context) }
     val scope = rememberCoroutineScope()
 
     var selectedTab by remember { mutableIntStateOf(0) }
+    var showTour by remember { mutableStateOf(!prefs.getBoolean("seen_quick_tour", false)) }
     var allPacks by remember { mutableStateOf<List<AndroidWordPack>>(emptyList()) }
     var enabledPackIDs by remember { mutableStateOf<Set<String>>(emptySet()) }
     var loadedPackWords by remember { mutableStateOf<Map<String, List<String>>>(emptyMap()) }
@@ -54,6 +57,13 @@ fun BoosterKeysApp() {
         } else {
             syncStatus = "Offline / Check GitHub URL token"
         }
+    }
+
+    if (showTour) {
+        QuickTourDialog(onDismiss = {
+            prefs.edit().putBoolean("seen_quick_tour", true).apply()
+            showTour = false
+        })
     }
 
     Scaffold(
@@ -128,18 +138,22 @@ fun BoosterKeysApp() {
                         }
                     }
                 )
-                2 -> GearTab(syncStatus) {
-                    scope.launch {
-                        syncStatus = "Checking for new drops..."
-                        val fetched = injector.fetchRemoteManifest()
-                        if (fetched.isNotEmpty()) {
-                            allPacks = fetched
-                            syncStatus = "Synced (${fetched.size} packs)"
-                        } else {
-                            syncStatus = "Sync failed - check OTA URL"
+                2 -> GearTab(
+                    syncStatus = syncStatus,
+                    onForceSync = {
+                        scope.launch {
+                            syncStatus = "Checking for new drops..."
+                            val fetched = injector.fetchRemoteManifest()
+                            if (fetched.isNotEmpty()) {
+                                allPacks = fetched
+                                syncStatus = "Synced (${fetched.size} packs)"
+                            } else {
+                                syncStatus = "Sync failed - check OTA URL"
+                            }
                         }
-                    }
-                }
+                    },
+                    onReplayTour = { showTour = true }
+                )
             }
         }
     }
@@ -149,16 +163,11 @@ fun BoosterKeysApp() {
 fun SegmentedBottomBar(selectedTab: Int, onSelectTab: (Int) -> Unit) {
     val tabs = listOf("Packs", "WordDeck", "Gear")
     Column(modifier = Modifier.fillMaxWidth().background(NebulaElevated)) {
-        // Illuminated cosmic cyan-to-purple top border separating the tray from pack cards
         Box(
             modifier = Modifier
                 .fillMaxWidth()
                 .height(2.dp)
-                .background(
-                    Brush.horizontalGradient(
-                        colors = listOf(CosmicPurple, ElectricCyan, CosmicPurple)
-                    )
-                )
+                .background(Brush.horizontalGradient(colors = listOf(CosmicPurple, ElectricCyan, CosmicPurple)))
         )
         Row(
             modifier = Modifier.fillMaxWidth().height(54.dp),
