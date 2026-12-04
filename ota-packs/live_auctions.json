@@ -1,6 +1,6 @@
 {
   "pack_id": "live_auctions",
-  "version": 1,
+  "version": 2,
   "words": [
     "Whatnot", "Mercari", "eBay", "TCGplayer", "Poshmark", "Depop", "Etsy",
     "Givvy", "Givvys", "Giveaway", "Buyer Givvy", "Follower Givvy", "Bookmark",
@@ -13,6 +13,12 @@
     "First Class", "Ground Advantage", "Priority", "Tracking", "Label", "Thermal",
     "Bubble Mailer", "Poly Mailer", "Boxed", "Bubble Wrap", "Fragile", "Minty",
     "Clean", "Fresh", "Pack Fresh", "Sleeved", "Toploaded", "Comp", "Comps",
-    "Last Sold", "Market Price", "Low", "Mid", "High", "Lot", "Bulk", "Singles"
+    "Last Sold", "Market Price", "Low", "Mid", "High", "Lot", "Bulk", "Singles",
+    "PWE", "BMWT", "Ground", "USPS", "UPS", "FedEx", "Pirate Ship", "Poly",
+    "Top Loader", "Team Bag", "Ding Defender", "Cardboard", "Painter's Tape",
+    "Masking Tape", "Scotch Tape", "No Tape", "Penny Sleeve", "Pull", "Pulled",
+    "Banger", "Nuke", "Heat", "Steal", "Cook", "Cooked", "Chat", "Mod",
+    "Prebid", "Prebids", "Custom", "Wheel Spin", "Duck Race", "Raffle", "Sponsor"
+
   ]
 }
