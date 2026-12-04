@@ -1,5 +1,5 @@
 {
-  "manifest_version": 1,
+  "manifest_version": 2,
   "last_updated": "2026-12-03",
   "packs": [
     {
@@ -16,9 +16,19 @@
       "id": "arc_raiders",
       "name": "ARC Raiders",
       "category": "Games",
-      "description": "Enemies, crafting parts, weapons, and extraction terms.",
+      "description": "ARC machines, Frozen Trail enemies, weapons, and extraction terms.",
       "version": 1,
       "file": "arc_raiders.json",
+      "default_enabled": false,
+      "is_custom_slot": false
+    },
+    {
+      "id": "fortnite",
+      "name": "Fortnite",
+      "category": "Games",
+      "description": "Items, POIs, mechanics, and competitive callouts.",
+      "version": 1,
+      "file": "fortnite.json",
       "default_enabled": false,
       "is_custom_slot": false
     },
@@ -63,6 +73,16 @@
       "is_custom_slot": false
     },
     {
+      "id": "live_auctions",
+      "name": "Live Auction & Reselling",
+      "category": "Collectibles",
+      "description": "Whatnot breaks, givvys, shipping terms, and comp lingo.",
+      "version": 1,
+      "file": "live_auctions.json",
+      "default_enabled": false,
+      "is_custom_slot": false
+    },
+    {
       "id": "custom_collectibles",
       "name": "Custom Collector Loadout",
       "category": "Collectibles",
@@ -75,7 +95,7 @@
     {
       "id": "uncensored",
       "name": "Uncensored / Swear Words",
-      "category": "Everyday",
+      "category": "Everyday & Culture",
       "description": "Stop autocorrect from changing profanity to ducking.",
       "version": 1,
       "file": "uncensored.json",
@@ -83,9 +103,39 @@
       "is_custom_slot": false
     },
     {
+      "id": "texting_shorthand",
+      "name": "Internet & Texting Shorthand",
+      "category": "Everyday & Culture",
+      "description": "Modern abbreviations so iOS stops auto-capitalizing or replacing them.",
+      "version": 1,
+      "file": "texting_shorthand.json",
+      "default_enabled": false,
+      "is_custom_slot": false
+    },
+    {
+      "id": "anime_manga",
+      "name": "Anime & Manga",
+      "category": "Everyday & Culture",
+      "description": "Japanese titles, tropes, honorifics, and popular series terms.",
+      "version": 1,
+      "file": "anime_manga.json",
+      "default_enabled": false,
+      "is_custom_slot": false
+    },
+    {
+      "id": "scifi_space",
+      "name": "Sci-Fi & Space Lore",
+      "category": "Everyday & Culture",
+      "description": "Cosmic, futuristic, and space-age vocabulary.",
+      "version": 1,
+      "file": "scifi_space.json",
+      "default_enabled": false,
+      "is_custom_slot": false
+    },
+    {
       "id": "custom_everyday",
       "name": "Custom Everyday Loadout",
-      "category": "Everyday",
+      "category": "Everyday & Culture",
       "description": "Add friends' names, local spots, or personal shorthand.",
       "version": 1,
       "file": "local_custom_everyday",
