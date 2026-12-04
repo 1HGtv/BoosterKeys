@@ -1,0 +1,20 @@
+{
+  "pack_id": "gaming_slang",
+  "version": 1,
+  "words": [
+    "GG", "GGs", "EZ", "GLHF", "AFK", "BRB", "IRL", "RNG", "DPS", "AoE",
+    "DoT", "HoT", "CC", "CD", "Cooldown", "Aggro", "Kite", "Kiting", "Gank",
+    "Nerf", "Nerfed", "Buff", "Buffed", "Meta", "Off-Meta", "OP", "Broken",
+    "Proc", "Procced", "Hitbox", "Hurtbox", "Iframe", "Iframes", "Lag",
+    "Desync", "Ping", "FPS", "Frame Rate", "Respawn", "Spawn", "Camp",
+    "Camping", "Sweat", "Sweaty", "Tryhard", "Smurf", "Smurfing", "Noob",
+    "Bot", "NPC", "Boss", "Raid", "Dungeon", "Loot", "Grind", "Grinding",
+    "Farm", "Farming", "Drop", "Drops", "Craft", "Crafting", "Build", "Spec",
+    "Poggers", "Pog", "PogChamp", "Copium", "Hopium", "LUL", "LULW", "KEKW",
+    "Kappa", "monkaS", "monkaW", "PepeHands", "Sadge", "CatJAM", "Based",
+    "Cringe", "Ratio", "W", "L", "Clutch", "Choke", "Throw", "Throwing",
+    "Tilt", "Tilted", "Salty", "Toxic", "Diff", "Carried", "Carry", "Mod",
+    "Mods", "Sub", "Subathon", "Gifted", "Bits", "Emote", "Emotes", "VOD",
+    "Clip", "Clipped", "Lurk", "Lurking", "Stream Snipe", "Discord", "Twitch"
+  ]
+}
