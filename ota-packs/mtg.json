@@ -1,6 +1,6 @@
 {
   "pack_id": "mtg",
-  "version": 1,
+  "version": 2,
   "words": [
     "MTG", "Magic: The Gathering", "WotC", "Planeswalker", "Commander", "EDH",
     "cEDH", "Standard", "Modern", "Pioneer", "Legacy", "Vintage", "Pauper",
@@ -23,9 +23,17 @@
     "Stack", "Priority", "Trigger", "ETB", "LTB", "Sacrifice", "Tokens",
     "Counterspell", "Board Wipe", "Removal", "Ramp", "Card Draw", "Tutor",
     "Combo", "Stax", "Voltron", "Aristocrats", "Spellslinger", "Reanimator",
-    "Gruul", "Burn", "Aggro", "Control", "Midrange", "Tempo", "Mulligan",
+    "Burn", "Aggro", "Control", "Midrange", "Tempo", "Mulligan",
     "Sideboard", "Playset", "Mythic", "Mythic Rare", "Foil", "Etched Foil",
     "Borderless", "Showcase", "Extended Art", "Serialized", "Secret Lair",
-    "Collector Booster", "Play Booster", "Set Booster", "Draft Booster", "Bundle"
+    "Collector Booster", "Play Booster", "Set Booster", "Draft Booster", "Bundle",
+        "Rhystic Study", "Smothering Tithe", "Cyclonic Rift", "Demonic Tutor",
+    "Vampiric Tutor", "Swords to Plowshares", "Path to Exile", "Lightning Bolt",
+    "Force of Will", "Mana Drain", "Bojuka Bog", "Reliquary Tower", "Gaea's Cradle",
+    "Universes Beyond", "Commander Damage", "Partner", "Background", "Companion",
+    "Cascade", "Storm", "Delve", "Convoke", "Affinity", "Landfall", "Flashback",
+    "Kicker", "Overload", "Morph", "Manifest", "Ninjutsu", "Annihilator", "Infect",
+    "Toxic", "Proliferate", "Planeswalk", "Emblem", "Mulligan"
+
   ]
 }
