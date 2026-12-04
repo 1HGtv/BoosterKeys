@@ -16,6 +16,13 @@
     "ETB", "Elite Trainer Box", "Booster", "Booster Box", "Booster Bundle",
     "Blister", "Sleeved Pack", "Case", "Break", "Rip", "Rips", "Hit", "Hits",
     "Chase", "Grail", "Pull", "Pulls", "Givvy", "Giveaway", "BIN", "OBO",
-    "Comps", "Comp", "Claim", "Claimed", "Lot", "Bundle", "Sealed", "Givvy"
+    "Comps", "Comp", "Claim", "Claimed", "Lot", "Bundle", "Sealed", "Givvy",
+    "Personal Break", "Box Break", "Team Break", "Divisional", "Hit Draft",
+    "Random Team", "Chaser", "Floor", "Ceiling", "Average", "Bounty", "Floor Card",
+    "Penny Sleeves", "Top Loaders", "Magnetic Case", "UV Protected", "Ding Defenders",
+    "Card Savers", "Binder", "Side-Loading", "Zip Binder", "Playmat", "Deck Box",
+    "Dice", "Damage Counters", "VSTAR Marker", "GX Marker", "Pop Report", "Low Pop",
+    "Pop 1", "Upcharge", "Subgrades", "Centering", "Corners", "Edges", "Surface"
+
   ]
 }
