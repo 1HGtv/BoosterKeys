@@ -1,0 +1,31 @@
+{
+  "pack_id": "mtg",
+  "version": 1,
+  "words": [
+    "MTG", "Magic: The Gathering", "WotC", "Planeswalker", "Commander", "EDH",
+    "cEDH", "Standard", "Modern", "Pioneer", "Legacy", "Vintage", "Pauper",
+    "Draft", "Sealed", "Limited", "Cube", "Prerelease", "Precon", "Proxies",
+    "Mana", "Mana Crypt", "Mana Vault", "Sol Ring", "Fetchland", "Shockland",
+    "Dual Land", "Triome", "Surveil Land", "Command Tower", "Arcane Signet",
+    "WUBRG", "Azorius", "Dimir", "Rakdos", "Gruul", "Selesnya", "Orzhov",
+    "Izzet", "Golgari", "Boros", "Simic", "Esper", "Grixis", "Jund", "Naya",
+    "Bant", "Abzan", "Jeskai", "Sultai", "Mardu", "Temur", "Colorless", "Eldrazi",
+    "Phyrexian", "Phyrexians", "Sliver", "Slivers", "Goblin", "Merfolk", "Elf",
+    "Vampire", "Zombie", "Dragon", "Angel", "Demon", "Sphinx", "Hydra",
+    "Jace", "Liliana", "Chandra", "Garruk", "Ajani", "Nissa", "Gideon",
+    "Sorin", "Nicol Bolas", "Ugin", "Urza", "Mishra", "Teferi", "Karn",
+    "Elspeth", "Kaya", "Vraska", "Nahiri", "Sarkhan", "Tamiyo", "Oko",
+    "Atraxa", "Krenko", "Korvold", "Yuriko", "Ur-Dragon", "Edgar Markov",
+    "Deathtouch", "Defender", "Double Strike", "Enchant", "Equip", "First Strike",
+    "Flash", "Flying", "Haste", "Hexproof", "Indestructible", "Lifelink",
+    "Menace", "Protection", "Prowess", "Reach", "Shroud", "Trample", "Vigilance",
+    "Ward", "Scry", "Surveil", "Mill", "Exile", "Graveyard", "Battlefield",
+    "Stack", "Priority", "Trigger", "ETB", "LTB", "Sacrifice", "Tokens",
+    "Counterspell", "Board Wipe", "Removal", "Ramp", "Card Draw", "Tutor",
+    "Combo", "Stax", "Voltron", "Aristocrats", "Spellslinger", "Reanimator",
+    "Gruul", "Burn", "Aggro", "Control", "Midrange", "Tempo", "Mulligan",
+    "Sideboard", "Playset", "Mythic", "Mythic Rare", "Foil", "Etched Foil",
+    "Borderless", "Showcase", "Extended Art", "Serialized", "Secret Lair",
+    "Collector Booster", "Play Booster", "Set Booster", "Draft Booster", "Bundle"
+  ]
+}
