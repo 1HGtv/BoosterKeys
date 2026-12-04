@@ -1,0 +1,15 @@
+{
+  "pack_id": "texting_shorthand",
+  "version": 1,
+  "words": [
+    "rn", "ngl", "idk", "idc", "imo", "imho", "tbh", "irl", "fwiw", "iykyk",
+    "fr", "frfr", "ong", "bet", "cap", "no cap", "lowkey", "highkey", "deadass",
+    "smh", "fml", "lmao", "lmfao", "rofl", "ikr", "nvm", "omw", "brb", "gtg",
+    "ttyl", "hmu", "wyd", "wya", "hyd", "hbu", "atm", "asap", "eta", "fyi",
+    "tmi", "tl;dr", "tldr", "ama", "eli5", "ftw", "ftl", "fomo", "yolo", "goat",
+    "goated", "sus", "vibe", "vibes", "vibing", "yeet", "oof", "bruh", "bro",
+    "fam", "bestie", "finna", "gonna", "wanna", "gotta", "kinda", "sorta",
+    "prolly", "bc", "cuz", "tho", "thru", "plz", "thx", "ty", "tysm", "np",
+    "yw", "mb", "sry", "msg", "pic", "pics", "vid", "vids", "bio", "dm", "dms"
+  ]
+}
