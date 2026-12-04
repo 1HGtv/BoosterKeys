@@ -15,6 +15,12 @@
     "Cringe", "Ratio", "W", "L", "Clutch", "Choke", "Throw", "Throwing",
     "Tilt", "Tilted", "Salty", "Toxic", "Diff", "Carried", "Carry", "Mod",
     "Mods", "Sub", "Subathon", "Gifted", "Bits", "Emote", "Emotes", "VOD",
-    "Clip", "Clipped", "Lurk", "Lurking", "Stream Snipe", "Discord", "Twitch"
+    "Clip", "Clipped", "Lurk", "Lurking", "Stream Snipe", "Discord", "Twitch",
+    "ADS", "Hipfire", "TTK", "Recoil", "Bloom", "Strafe", "Bunny Hop", "Bhop",
+    "Peek", "Jiggle Peek", "Wallbang", "Prefire", "Crosshair", "Sens", "DPI",
+    "FOV", "VSync", "DLSS", "FSR", "Ray Tracing", "Bottleneck", "Stutter",
+    "Packet Loss", "Rubberbanding", "Server Tick", "Matchmaking", "SBMM", "EOMM",
+    "Ranked", "Elo", "MMR", "Derank", "Hardstuck", "Boosted", "Teaming", "Griefing"
+
   ]
 }
