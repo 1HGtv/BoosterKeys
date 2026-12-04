@@ -1,6 +1,7 @@
 package com.onehgtv.boosterkeys
 
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
@@ -46,8 +47,9 @@ fun RotatingPromoBanner() {
 
     val (logoRes, headline, targetUrl) = promos[promoIndex]
     Card(
-        colors = CardDefaults.cardColors(containerColor = NebulaElevated),
-        shape = RoundedCornerShape(12.dp),
+    colors = CardDefaults.cardColors(containerColor = NebulaElevated),
+    border = BorderStroke(1.dp, ElectricCyan.copy(alpha = 0.45f)),
+    shape = RoundedCornerShape(12.dp),
         modifier = Modifier
             .fillMaxWidth()
             .clickable {
