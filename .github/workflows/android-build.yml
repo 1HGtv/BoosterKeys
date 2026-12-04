@@ -39,4 +39,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: BoosterKeys-Android-Debug
-          path: android-app/build/outputs/apk/debug/android-app-debug.apk
+          path: android-app/build/outputs/apk/debug/*.apk
+
