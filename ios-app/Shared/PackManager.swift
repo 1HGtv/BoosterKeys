@@ -7,7 +7,7 @@ struct AppConfig {
     static let appGroupID = "REPLACE_WITH_YOUR_APP_GROUP_ID"
     
     // 2. Replace with your GitHub Raw folder URL (e.g., "https://githubusercontent.com")
-    static let otaBaseURL = "REPLACE_WITH_YOUR_GITHUB_RAW_URL"
+    static let otaBaseURL = "https://raw.githubusercontent.com/1HGtv/BoosterKeys/refs/heads/main/ota-packs/"
     
     // 3. Optional: Replace with a webhook URL if you enable anonymous word suggestions later
     static let anonymousWordWebhookURL = "REPLACE_WITH_YOUR_WEBHOOK_URL_OR_LEAVE_EMPTY"
