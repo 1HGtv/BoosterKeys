@@ -1,6 +1,6 @@
 {
   "pack_id": "arc_raiders",
-  "version": 1,
+  "version": 2,
   "words": [
     "ARC", "Raider", "Raiders", "Speranza", "Topside", "Extraction", "Extract",
     "Wasp", "Hornet", "Snitch", "Tick", "Pop", "Fireball", "Turret", "Sentinel",
@@ -16,7 +16,12 @@
     "Bully", "Bully Fragmenter", "Dolabra", "Bantam", "Rascal", "Stiletto",
     "Tether Launcher", "Showstopper", "Jolt Mine", "Snap Blast Grenade",
     "Pendola Pass", "Frozen Trail", "Electromagnetic Storm", "Amplification Module",
-    "Raider Tokens", "Wolfpack", "Deadline", "Gunsmith", "Outpost"
+    "Raider Tokens", "Wolfpack", "Deadline", "Gunsmith", "Outpost",
+    "Scrappy", "Speranza", "Speranzan", "Workshop", "Speranza Market",
+    "Creds", "Raider Deck", "Free Loadout", "Safe Pocket", "Field Depot",
+    "Supply Drop", "Probe", "Husk", "ARC Core", "Circuitry", "Fabric",
+    "Rubber Parts", "Metal Parts", "Chemicals", "Plastic Parts", "Shield Recharger"
+
 
   ]
 }
