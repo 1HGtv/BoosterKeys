@@ -1,0 +1,21 @@
+{
+  "pack_id": "tcg_collectibles",
+  "version": 1,
+  "words": [
+    "TCG", "Holo", "Reverse Holo", "Non-Holo", "Full Art", "Alt Art", "SIR",
+    "SAR", "AR", "IR", "UR", "HR", "SR", "RR", "RRR", "CSR", "CHR",
+    "Gold Star", "Radiant", "Illustration Rare", "Special Illustration Rare",
+    "Art Rare", "Poké Ball Holo", "Master Ball Holo", "Cosmos Holo", "Stamped",
+    "Promo", "First Edition", "1st Ed", "Shadowless", "Unlimited",
+    "PSA", "CGC", "BGS", "SGC", "TAG", "AGS", "Gem Mint", "Pristine", "Black Label",
+    "Slab", "Slabbed", "Raw", "Ungraded", "NM", "Near Mint", "LP", "Lightly Played",
+    "MP", "Moderately Played", "HP", "Heavily Played", "DMG", "Whitening",
+    "Off-Center", "OC", "Miscut", "Print Line", "Silvering", "Swirl",
+    "Toploader", "Penny Sleeve", "Card Saver", "Semi-Rigid", "One-Touch",
+    "Mag", "Team Bag", "Ding Defend", "Bubble Mailer", "BMWT", "PWE",
+    "ETB", "Elite Trainer Box", "Booster", "Booster Box", "Booster Bundle",
+    "Blister", "Sleeved Pack", "Case", "Break", "Rip", "Rips", "Hit", "Hits",
+    "Chase", "Grail", "Pull", "Pulls", "Givvy", "Giveaway", "BIN", "OBO",
+    "Comps", "Comp", "Claim", "Claimed", "Lot", "Bundle", "Sealed", "Givvy"
+  ]
+}
